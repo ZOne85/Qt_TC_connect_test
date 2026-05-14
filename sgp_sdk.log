@@ -1,0 +1,492 @@
+[2026-01-27 15:39:12][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-27 15:39:12][SGP_Login 35] SGP_Login in  
+[2026-01-27 15:39:17][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:39:17][SGP_Login 43] SGP_Login out  
+[2026-01-27 15:39:22][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:39:22][DeviceManager::getHeatMap 1499] post:  {
+[2026-01-27 15:39:22]  "action": "request",
+[2026-01-27 15:39:22]  "cmdtype": 522,
+[2026-01-27 15:39:22]  "message": {
+[2026-01-27 15:39:22]  },
+[2026-01-27 15:39:22]  "sequence": 1,
+[2026-01-27 15:39:22]  "token": ""
+[2026-01-27 15:39:22]}  ,recv:    
+[2026-01-27 15:39:27][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:39:27][DeviceManager::getHeatMap 1499] post:  {
+[2026-01-27 15:39:27]  "action": "request",
+[2026-01-27 15:39:27]  "cmdtype": 522,
+[2026-01-27 15:39:27]  "message": {
+[2026-01-27 15:39:27]  },
+[2026-01-27 15:39:27]  "sequence": 1,
+[2026-01-27 15:39:27]  "token": ""
+[2026-01-27 15:39:27]}  ,recv:    
+[2026-01-27 15:39:32][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:39:32][DeviceManager::getHeatMap 1499] post:  {
+[2026-01-27 15:39:32]  "action": "request",
+[2026-01-27 15:39:32]  "cmdtype": 522,
+[2026-01-27 15:39:32]  "message": {
+[2026-01-27 15:39:32]  },
+[2026-01-27 15:39:32]  "sequence": 1,
+[2026-01-27 15:39:32]  "token": ""
+[2026-01-27 15:39:32]}  ,recv:    
+[2026-01-27 15:39:37][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:39:37][DeviceManager::getHeatMap 1499] post:  {
+[2026-01-27 15:39:37]  "action": "request",
+[2026-01-27 15:39:37]  "cmdtype": 522,
+[2026-01-27 15:39:37]  "message": {
+[2026-01-27 15:39:37]  },
+[2026-01-27 15:39:37]  "sequence": 1,
+[2026-01-27 15:39:37]  "token": ""
+[2026-01-27 15:39:37]}  ,recv:    
+[2026-01-27 15:39:42][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:39:42][DeviceManager::getHeatMap 1499] post:  {
+[2026-01-27 15:39:42]  "action": "request",
+[2026-01-27 15:39:42]  "cmdtype": 522,
+[2026-01-27 15:39:42]  "message": {
+[2026-01-27 15:39:42]  },
+[2026-01-27 15:39:42]  "sequence": 1,
+[2026-01-27 15:39:42]  "token": ""
+[2026-01-27 15:39:42]}  ,recv:    
+[2026-01-27 15:39:42][SGP_Logout 50] SGP_Logout in  
+[2026-01-27 15:39:43][SGP_Logout 58] SGP_Logout out  
+[2026-01-27 15:39:43][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-01-27 15:39:44][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-01-27 15:43:46][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-27 15:43:46][SGP_Login 35] SGP_Login in  
+[2026-01-27 15:43:51][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:43:51][SGP_Login 43] SGP_Login out  
+[2026-01-27 15:43:51][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-27 15:43:51][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-27 15:43:56][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:43:56][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-01-27 15:43:56][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-01-27 15:44:01][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:44:01][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-01-27 15:44:06][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:44:06][DeviceManager::getHeatMap 1203] post:  {
+[2026-01-27 15:44:06]  "action": "request",
+[2026-01-27 15:44:06]  "cmdtype": 522,
+[2026-01-27 15:44:06]  "message": {
+[2026-01-27 15:44:06]  },
+[2026-01-27 15:44:06]  "sequence": 1,
+[2026-01-27 15:44:06]  "token": ""
+[2026-01-27 15:44:06]}  ,recv:    
+[2026-01-27 15:44:06][SGP_Logout 50] SGP_Logout in  
+[2026-01-27 15:44:07][SGP_Logout 58] SGP_Logout out  
+[2026-01-27 15:44:07][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-01-27 15:44:08][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-01-27 15:45:49][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-27 15:45:49][SGP_Login 35] SGP_Login in  
+[2026-01-27 15:45:54][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:45:54][SGP_Login 43] SGP_Login out  
+[2026-01-27 15:45:54][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-27 15:45:54][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-27 15:45:59][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.168:80  
+[2026-01-27 15:45:59][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-01-27 15:45:59][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-01-27 15:46:53][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-27 15:46:53][SGP_Login 35] SGP_Login in  
+[2026-01-27 15:46:53][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-01-27 15:46:53][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-01-27 15:46:53][WsClient::login 645] send login  
+[2026-01-27 15:46:53][WsClient::processControl 1145] processControl start  
+[2026-01-27 15:46:53][WsClient::recv_message 151] login success retcode =  0  , token =  32deb67c22a411b2abb0f81d78728357  
+[2026-01-27 15:46:53][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-01-27 15:46:53][SGP_Login 43] SGP_Login out  
+[2026-01-27 15:46:53][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-27 15:46:53][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-27 15:46:53][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-01-27 15:46:53][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-01-27 15:46:53][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-01-27 15:46:53][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-01-27 15:46:54][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-01-27 15:46:56][SGP_Logout 50] SGP_Logout in  
+[2026-01-27 15:46:56][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-01-27 15:46:56][WsClient::processControl 1195] processControl end  
+[2026-01-27 15:46:57][SGP_Logout 58] SGP_Logout out  
+[2026-01-27 15:46:57][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-01-27 15:46:58][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-01-27 15:52:53][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-27 15:52:53][SGP_Login 35] SGP_Login in  
+[2026-01-27 15:52:55][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-01-27 15:52:55][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-01-27 15:52:55][WsClient::login 645] send login  
+[2026-01-27 15:52:55][WsClient::processControl 1145] processControl start  
+[2026-01-27 15:52:55][WsClient::recv_message 151] login success retcode =  0  , token =  0b22749222a511b2a048f81d78728357  
+[2026-01-27 15:52:55][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-01-27 15:52:55][SGP_Login 43] SGP_Login out  
+[2026-01-27 15:52:55][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-27 15:52:55][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-27 15:52:56][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-01-27 15:52:56][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-01-27 15:52:56][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-01-27 15:52:56][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-01-27 15:52:56][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-01-27 15:52:56][SGP_Logout 50] SGP_Logout in  
+[2026-01-27 15:52:56][WsClient::processControl 1195] processControl end  
+[2026-01-27 15:52:56][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-01-27 15:52:57][SGP_Logout 58] SGP_Logout out  
+[2026-01-27 15:52:57][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-01-27 15:52:58][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-01-27 15:53:19][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-27 15:53:19][SGP_Login 35] SGP_Login in  
+[2026-01-27 15:53:19][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-01-27 15:53:19][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-01-27 15:53:19][WsClient::login 645] send login  
+[2026-01-27 15:53:19][WsClient::processControl 1145] processControl start  
+[2026-01-27 15:53:19][WsClient::recv_message 151] login success retcode =  0  , token =  190d4c6222a511b2b2d0f81d78728357  
+[2026-01-27 15:53:19][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-01-27 15:53:19][SGP_Login 43] SGP_Login out  
+[2026-01-27 15:53:19][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-27 15:53:19][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-27 15:53:19][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-01-27 15:53:19][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-01-27 15:53:19][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-01-27 15:53:19][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-01-27 15:53:21][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-01-27 15:53:22][SGP_Logout 50] SGP_Logout in  
+[2026-01-27 15:53:23][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-01-27 15:53:23][WsClient::processControl 1195] processControl end  
+[2026-01-27 15:53:23][SGP_Logout 58] SGP_Logout out  
+[2026-01-27 15:53:23][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-01-27 15:53:24][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-01-27 16:07:46][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-27 16:07:46][SGP_Login 35] SGP_Login in  
+[2026-01-27 16:07:46][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-01-27 16:07:46][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-01-27 16:07:46][WsClient::login 645] send login  
+[2026-01-27 16:07:46][WsClient::processControl 1145] processControl start  
+[2026-01-27 16:07:46][WsClient::recv_message 151] login success retcode =  0  , token =  1e0035a222a711b2af83f81d78728357  
+[2026-01-27 16:07:46][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-01-27 16:07:46][SGP_Login 43] SGP_Login out  
+[2026-01-27 16:07:46][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-27 16:07:46][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-27 16:07:46][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-01-27 16:07:46][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-01-27 16:07:46][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-01-27 16:07:46][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-01-27 16:07:48][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-01-27 16:07:50][SGP_Logout 50] SGP_Logout in  
+[2026-01-27 16:07:50][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-01-27 16:07:50][WsClient::processControl 1195] processControl end  
+[2026-01-27 16:07:51][SGP_Logout 58] SGP_Logout out  
+[2026-01-27 16:07:51][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-01-27 16:07:52][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-01-28 13:58:32][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-28 13:58:32][SGP_Login 35] SGP_Login in  
+[2026-01-28 13:58:37][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-01-28 13:58:37][SGP_Login 43] SGP_Login out  
+[2026-01-28 13:58:37][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-28 13:58:37][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-28 13:59:17][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-28 13:59:17][SGP_Login 35] SGP_Login in  
+[2026-01-28 13:59:17][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-01-28 13:59:17][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-01-28 13:59:17][WsClient::login 645] send login  
+[2026-01-28 13:59:17][WsClient::processControl 1145] processControl start  
+[2026-01-28 13:59:17][WsClient::recv_message 151] login success retcode =  0  , token =  5e212fb422a811b28c07f81d78728357  
+[2026-01-28 13:59:17][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-01-28 13:59:17][SGP_Login 43] SGP_Login out  
+[2026-01-28 13:59:17][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-28 13:59:17][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-28 13:59:17][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-01-28 13:59:17][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-01-28 13:59:17][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-01-28 13:59:17][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-01-28 13:59:18][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-01-28 13:59:20][SGP_Logout 50] SGP_Logout in  
+[2026-01-28 13:59:20][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-01-28 13:59:20][WsClient::processControl 1195] processControl end  
+[2026-01-28 13:59:21][SGP_Logout 58] SGP_Logout out  
+[2026-01-28 13:59:21][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-01-28 13:59:22][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-01-28 16:11:22][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-28 16:11:22][SGP_Login 35] SGP_Login in  
+[2026-01-28 16:11:22][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-01-28 16:11:22][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-01-28 16:11:22][WsClient::login 645] send login  
+[2026-01-28 16:11:22][WsClient::processControl 1145] processControl start  
+[2026-01-28 16:11:22][WsClient::recv_message 151] login success retcode =  0  , token =  daca121022a811b2bdfff81d78728357  
+[2026-01-28 16:11:22][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-01-28 16:11:22][SGP_Login 43] SGP_Login out  
+[2026-01-28 16:11:22][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-28 16:11:22][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-28 16:11:22][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-01-28 16:11:22][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-01-28 16:11:22][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-01-28 16:11:22][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-01-28 16:11:23][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-01-28 16:11:25][SGP_Logout 50] SGP_Logout in  
+[2026-01-28 16:11:25][WsClient::processControl 1195] processControl end  
+[2026-01-28 16:11:25][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-01-28 16:11:26][SGP_Logout 58] SGP_Logout out  
+[2026-01-28 16:11:26][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-01-28 16:11:27][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-01-28 16:11:37][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-28 16:11:37][SGP_Login 35] SGP_Login in  
+[2026-01-28 16:11:37][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-01-28 16:11:37][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-01-28 16:11:37][WsClient::login 645] send login  
+[2026-01-28 16:11:37][WsClient::processControl 1145] processControl start  
+[2026-01-28 16:11:37][WsClient::recv_message 151] login success retcode =  0  , token =  e3c30f3422a811b28068f81d78728357  
+[2026-01-28 16:11:37][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-01-28 16:11:37][SGP_Login 43] SGP_Login out  
+[2026-01-28 16:11:37][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-28 16:11:37][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-28 16:11:37][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-01-28 16:11:37][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-01-28 16:11:37][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-01-28 16:11:37][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-01-28 16:11:37][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-01-28 16:11:37][SGP_Logout 50] SGP_Logout in  
+[2026-01-28 16:11:37][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-01-28 16:11:37][WsClient::processControl 1195] processControl end  
+[2026-01-28 16:11:38][SGP_Logout 58] SGP_Logout out  
+[2026-01-28 16:11:38][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-01-28 16:11:39][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-01-28 16:11:44][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-28 16:11:44][SGP_Login 35] SGP_Login in  
+[2026-01-28 16:11:44][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-01-28 16:11:44][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-01-28 16:11:44][WsClient::login 645] send login  
+[2026-01-28 16:11:44][WsClient::processControl 1145] processControl start  
+[2026-01-28 16:11:44][WsClient::recv_message 151] login success retcode =  0  , token =  e8336df222a811b2b043f81d78728357  
+[2026-01-28 16:11:44][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-01-28 16:11:44][SGP_Login 43] SGP_Login out  
+[2026-01-28 16:11:44][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-28 16:11:44][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-28 16:11:44][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-01-28 16:11:44][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-01-28 16:11:44][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-01-28 16:11:44][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-01-28 16:11:46][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-01-28 16:11:49][SGP_Logout 50] SGP_Logout in  
+[2026-01-28 16:11:49][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-01-28 16:11:49][WsClient::processControl 1195] processControl end  
+[2026-01-28 16:11:50][SGP_Logout 58] SGP_Logout out  
+[2026-01-28 16:11:50][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-01-28 16:11:51][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-01-28 16:12:15][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-01-28 16:12:15][SGP_Login 35] SGP_Login in  
+[2026-01-28 16:12:15][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-01-28 16:12:15][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-01-28 16:12:15][WsClient::login 645] send login  
+[2026-01-28 16:12:15][WsClient::processControl 1145] processControl start  
+[2026-01-28 16:12:15][WsClient::recv_message 151] login success retcode =  0  , token =  fa5b7cea22a811b294e0f81d78728357  
+[2026-01-28 16:12:15][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-01-28 16:12:15][SGP_Login 43] SGP_Login out  
+[2026-01-28 16:12:15][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-01-28 16:12:15][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-01-28 16:12:15][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-01-28 16:12:15][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-01-28 16:12:15][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-01-28 16:12:15][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-01-28 16:12:16][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-04-14 17:47:21][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-04-14 17:47:21][SGP_Login 35] SGP_Login in  
+[2026-04-14 17:47:26][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 17:47:26][SGP_Login 43] SGP_Login out  
+[2026-04-14 17:47:26][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-04-14 17:47:26][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-04-14 17:47:31][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 17:47:31][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-04-14 17:47:31][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-04-14 17:47:36][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 17:47:36][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-04-14 17:49:13][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-04-14 17:49:13][SGP_Login 35] SGP_Login in  
+[2026-04-14 17:49:18][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 17:49:18][SGP_Login 43] SGP_Login out  
+[2026-04-14 17:49:18][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-04-14 17:49:18][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-04-14 17:49:23][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 17:49:23][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-04-14 17:49:23][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-04-14 17:49:28][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 17:49:28][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-04-14 17:49:33][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 17:49:33][DeviceManager::getHeatMap 1203] post:  {
+[2026-04-14 17:49:33]  "action": "request",
+[2026-04-14 17:49:33]  "cmdtype": 522,
+[2026-04-14 17:49:33]  "message": {
+[2026-04-14 17:49:33]  },
+[2026-04-14 17:49:33]  "sequence": 1,
+[2026-04-14 17:49:33]  "token": ""
+[2026-04-14 17:49:33]}  ,recv:    
+[2026-04-14 17:49:33][SGP_Logout 50] SGP_Logout in  
+[2026-04-14 17:49:34][SGP_Logout 58] SGP_Logout out  
+[2026-04-14 17:49:34][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-04-14 17:49:35][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-04-14 17:57:13][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-04-14 17:57:13][SGP_Login 35] SGP_Login in  
+[2026-04-14 17:57:18][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 17:57:18][SGP_Login 43] SGP_Login out  
+[2026-04-14 17:57:18][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-04-14 17:57:19][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-04-14 17:58:09][SGP_InitDevice 10] SGP_InitDevice in  
+[2026-04-14 17:58:09][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-04-14 17:58:09][SGP_Login 35] SGP_Login in  
+[2026-04-14 17:58:14][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 17:58:14][SGP_Login 43] SGP_Login out  
+[2026-04-14 17:58:14][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-04-14 17:58:15][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-04-14 17:58:39][SGP_InitDevice 10] SGP_InitDevice in  
+[2026-04-14 17:58:39][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-04-14 17:58:39][SGP_Login 35] SGP_Login in  
+[2026-04-14 17:58:44][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 17:58:44][SGP_Login 43] SGP_Login out  
+[2026-04-14 17:58:44][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-04-14 17:58:45][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-04-14 18:05:01][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-04-14 18:05:01][SGP_Login 35] SGP_Login in  
+[2026-04-14 18:05:06][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 18:05:06][SGP_Login 43] SGP_Login out  
+[2026-04-14 18:05:06][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-04-14 18:05:06][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-04-14 18:05:11][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 18:05:11][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-04-14 18:05:11][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-04-14 18:05:16][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 18:05:16][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-04-14 18:05:21][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 18:05:21][DeviceManager::getHeatMap 1203] post:  {
+[2026-04-14 18:05:21]  "action": "request",
+[2026-04-14 18:05:21]  "cmdtype": 522,
+[2026-04-14 18:05:21]  "message": {
+[2026-04-14 18:05:21]  },
+[2026-04-14 18:05:21]  "sequence": 1,
+[2026-04-14 18:05:21]  "token": ""
+[2026-04-14 18:05:21]}  ,recv:    
+[2026-04-14 18:05:21][SGP_Logout 50] SGP_Logout in  
+[2026-04-14 18:05:22][SGP_Logout 58] SGP_Logout out  
+[2026-04-14 18:05:22][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-04-14 18:05:23][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-04-14 18:05:41][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-04-14 18:05:41][SGP_Login 35] SGP_Login in  
+[2026-04-14 18:05:46][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 18:05:46][SGP_Login 43] SGP_Login out  
+[2026-04-14 18:05:46][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-04-14 18:05:46][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-04-14 18:05:51][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 18:05:51][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-04-14 18:05:51][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-04-14 18:05:56][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 18:05:56][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-04-14 18:06:01][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 18:06:01][DeviceManager::getHeatMap 1203] post:  {
+[2026-04-14 18:06:01]  "action": "request",
+[2026-04-14 18:06:01]  "cmdtype": 522,
+[2026-04-14 18:06:01]  "message": {
+[2026-04-14 18:06:01]  },
+[2026-04-14 18:06:01]  "sequence": 1,
+[2026-04-14 18:06:01]  "token": ""
+[2026-04-14 18:06:01]}  ,recv:    
+[2026-04-14 18:06:01][SGP_Logout 50] SGP_Logout in  
+[2026-04-14 18:06:02][SGP_Logout 58] SGP_Logout out  
+[2026-04-14 18:06:02][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-04-14 18:06:03][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-04-14 18:06:18][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-04-14 18:06:18][SGP_Login 35] SGP_Login in  
+[2026-04-14 18:06:23][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-04-14 18:06:23][SGP_Login 43] SGP_Login out  
+[2026-04-14 18:06:23][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-04-14 18:06:23][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-05-08 16:44:56][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-05-08 16:44:56][SGP_Login 35] SGP_Login in  
+[2026-05-08 16:46:28][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-05-08 16:46:28][SGP_Login 35] SGP_Login in  
+[2026-05-08 16:46:28][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-05-08 16:46:28][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-05-08 16:46:28][WsClient::login 645] send login  
+[2026-05-08 16:46:28][WsClient::processControl 1145] processControl start  
+[2026-05-08 16:46:28][WsClient::recv_message 151] login success retcode =  0  , token =  4731d9e622e111b2acddf81d78728357  
+[2026-05-08 16:46:28][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-05-08 16:46:28][SGP_Login 43] SGP_Login out  
+[2026-05-08 16:46:28][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-05-08 16:46:28][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-05-08 16:46:28][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-05-08 16:46:28][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-05-08 16:46:28][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-05-08 16:46:28][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-05-08 16:46:29][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-05-08 16:46:31][SGP_Logout 50] SGP_Logout in  
+[2026-05-08 16:46:31][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-05-08 16:46:31][WsClient::processControl 1195] processControl end  
+[2026-05-08 16:46:32][SGP_Logout 58] SGP_Logout out  
+[2026-05-08 16:46:32][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-05-08 16:46:33][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-05-08 16:49:06][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-05-08 16:49:06][SGP_Login 35] SGP_Login in  
+[2026-05-08 16:49:09][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-05-08 16:49:09][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-05-08 16:49:09][WsClient::login 645] send login  
+[2026-05-08 16:49:09][WsClient::processControl 1145] processControl start  
+[2026-05-08 16:49:09][WsClient::recv_message 151] login success retcode =  0  , token =  a711dff022e111b2b456f81d78728357  
+[2026-05-08 16:49:09][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-05-08 16:49:09][SGP_Login 43] SGP_Login out  
+[2026-05-08 16:49:09][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-05-08 16:49:09][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-05-08 16:49:09][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-05-08 16:49:09][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-05-08 16:49:09][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-05-08 16:49:09][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-05-08 16:49:09][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-05-08 16:49:10][SGP_Logout 50] SGP_Logout in  
+[2026-05-08 16:49:10][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-05-08 16:49:10][WsClient::processControl 1195] processControl end  
+[2026-05-08 16:49:11][SGP_Logout 58] SGP_Logout out  
+[2026-05-08 16:49:11][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-05-08 16:49:12][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-05-08 16:49:36][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-05-08 16:49:36][SGP_Login 35] SGP_Login in  
+[2026-05-08 16:49:41][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-05-08 16:49:41][SGP_Login 43] SGP_Login out  
+[2026-05-08 16:49:41][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-05-08 16:49:41][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-05-08 16:49:46][HttpClient::post 62] TimeoutException:  Timeout: connect timed out: 192.168.1.111:80  
+[2026-05-08 16:49:46][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-05-08 16:49:46][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-05-08 16:50:39][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-05-08 16:50:39][SGP_Login 35] SGP_Login in  
+[2026-05-08 16:50:39][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-05-08 16:50:39][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-05-08 16:50:39][WsClient::login 645] send login  
+[2026-05-08 16:50:39][WsClient::processControl 1145] processControl start  
+[2026-05-08 16:50:39][WsClient::recv_message 151] login success retcode =  0  , token =  dc69d70c22e111b2a55bf81d78728357  
+[2026-05-08 16:50:39][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-05-08 16:50:39][SGP_Login 43] SGP_Login out  
+[2026-05-08 16:50:39][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-05-08 16:50:39][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-05-08 16:50:39][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-05-08 16:50:39][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-05-08 16:50:39][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-05-08 16:50:39][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-05-08 16:50:41][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-05-08 16:50:43][SGP_Logout 50] SGP_Logout in  
+[2026-05-08 16:50:43][WsClient::processControl 1195] processControl end  
+[2026-05-08 16:50:43][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-05-08 16:50:44][SGP_Logout 58] SGP_Logout out  
+[2026-05-08 16:50:44][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-05-08 16:50:45][SGP_UnInitDevice 30] SGP_UnInitDevice out  
+[2026-05-11 16:10:37][SGP_InitDevice 17] SGP_InitDevice out  
+[2026-05-11 16:10:37][SGP_Login 35] SGP_Login in  
+[2026-05-11 16:10:37][WsClient::start 944] SGP_Login WsClient start   80  
+[2026-05-11 16:10:37][WsClient::threadHandleControl 1105] threadHandleControl login start  
+[2026-05-11 16:10:37][WsClient::login 645] send login  
+[2026-05-11 16:10:37][WsClient::processControl 1145] processControl start  
+[2026-05-11 16:10:37][WsClient::recv_message 151] login success retcode =  0  , token =  35afbc3222e211b295f9f81d78728357  
+[2026-05-11 16:10:37][WsClient::processHeartbeat 373] processHeartbeat start  
+[2026-05-11 16:10:37][SGP_Login 43] SGP_Login out  
+[2026-05-11 16:10:37][SGP_GetScreenCapture 408] SGP_GetScreenCapture in  
+[2026-05-11 16:10:37][DeviceManager::getScreenCapture 1334] getScreenCapture path:  ./screenpic.jpg  
+[2026-05-11 16:10:37][SGP_GetScreenCapture 416] SGP_GetScreenCapture out  
+[2026-05-11 16:10:37][SGP_GetGeneralInfo 64] SGP_GetGeneralInfo in  
+[2026-05-11 16:10:37][SGP_GetGeneralInfo 72] SGP_GetGeneralInfo out  
+[2026-05-11 16:10:37][SGP_GetImageTemps 500] SGP_GetImageTemps in  
+[2026-05-11 16:10:39][SGP_GetImageTemps 507] SGP_GetImageTemps out  
+[2026-05-11 16:10:40][SGP_Logout 50] SGP_Logout in  
+[2026-05-11 16:10:40][WsClient::processControl 1195] processControl end  
+[2026-05-11 16:10:40][WsClient::processHeartbeat 418] processHeartbeat end  
+[2026-05-11 16:10:41][SGP_Logout 58] SGP_Logout out  
+[2026-05-11 16:10:41][SGP_UnInitDevice 23] SGP_UnInitDevice in  
+[2026-05-11 16:10:42][SGP_UnInitDevice 30] SGP_UnInitDevice out  
